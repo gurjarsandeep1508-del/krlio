@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090d19"><meta name="description" content="Krlio.ai — turn your ideas into videos.">
+<title>Krlio.ai — AI Video Maker</title><link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="app-shell">
+<aside class="sidebar">
+  <a class="brand" href="#"><span class="brand-mark">K</span><span>krlio<span class="brand-dot">.ai</span></span></a>
+  <div class="side-label">WORKSPACE</div>
+  <a class="nav active" href="#create"><span>✦</span> Create video</a>
+  <a class="nav" href="#how"><span>▣</span> My projects</a>
+  <div class="side-bottom"><div class="plan"><span class="plan-icon">✧</span><div><b>Free workspace</b><small>Browser demo included</small></div></div><p>Real AI generation needs a connected provider API.</p></div>
+</aside>
+<main class="main">
+<header class="topbar"><div class="mobile-brand">✦ krlio.ai</div><div class="top-actions"><span class="status-pill"><i></i><span id="api-status">Checking AI connection…</span></span><button class="avatar" title="Account">K</button></div></header>
+<section class="hero" id="create"><div class="eyebrow"><span>✦</span> YOUR AI CREATIVE STUDIO</div><h1>Ideas into videos.<br><em>Made simple.</em></h1><p>अपना आइडिया लिखें और उसे वीडियो में बदलें। शुरुआत ब्राउज़र डेमो से करें या AI API कनेक्ट करें।</p></section>
+<div class="workspace">
+<section class="panel create-panel">
+<div class="panel-heading"><div><span class="step">01</span><h2>Describe your video</h2></div><span class="tag">TEXT TO VIDEO</span></div>
+<label for="prompt">आप क्या वीडियो बनाना चाहते हैं?</label>
+<textarea id="prompt" maxlength="2000" placeholder="उदाहरण: सुनहरी रोशनी में पहाड़ों के ऊपर उड़ता हुआ एक ईगल, cinematic camera movement…"></textarea>
+<div class="prompt-foot"><span>बेहतर परिणाम के लिए दृश्य, माहौल और कैमरा मूवमेंट लिखें।</span><span id="count">0 / 2000</span></div>
+<div class="field-grid">
+ <div><label for="ratio">Aspect ratio</label><select id="ratio"><option value="16:9">Landscape · 16:9</option><option value="9:16">Portrait · 9:16</option><option value="1:1">Square · 1:1</option></select></div>
+ <div><label for="duration">Duration</label><select id="duration"><option value="5">5 seconds</option><option value="10" selected>10 seconds</option><option value="15">15 seconds</option></select></div>
+</div>
+<div class="action-row"><button class="btn secondary" id="demo-btn">Preview demo</button><button class="btn primary" id="generate-btn"><span>✦</span> Generate video <span>→</span></button></div>
+<div id="message" class="message" role="status">डेमो वीडियो तुरंत बनाया जा सकता है। असली AI वीडियो के लिए API कनेक्शन चाहिए।</div>
+</section>
+<section class="panel preview-panel">
+<div class="panel-heading"><div><span class="step">02</span><h2>Preview</h2></div><span class="live-tag"><i></i> READY</span></div>
+<div class="preview-wrap"><canvas id="preview" width="1280" height="720"></canvas><div class="preview-overlay" id="placeholder"><div class="play-icon">▶</div><b>Your video preview</b><span>आपका वीडियो यहाँ दिखाई देगा</span></div></div>
+<div class="preview-meta"><div><span class="meta-label">OUTPUT</span><b id="output-label">16:9 · 10 sec</b></div><a id="download" class="download disabled" href="#">↓ Download demo</a></div>
+<div class="provider-result" id="provider-result" hidden></div>
+</section>
+</div>
+<section class="bottom-info" id="how"><div><span class="info-icon">✧</span><div><b>Start for free</b><p>Demo preview आपके ब्राउज़र में बनता है।</p></div></div><div><span class="info-icon">⌘</span><div><b>Connect AI provider</b><p>Real text-to-video के लिए server API key लगती है।</p></div></div><div><span class="info-icon">↗</span><div><b>Publish your app</b><p>Node-compatible hosting पर deploy करें।</p></div></div></section>
+<footer>© 2026 Krlio.ai <span>Built for creators</span></footer>
+</main></div><script src="/app.js"></script>
+</body></html>
